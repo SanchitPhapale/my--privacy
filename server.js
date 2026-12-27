@@ -46,9 +46,9 @@ if (!fs.existsSync("uploads")) {
 
 // Room Configuration
 const ROOM_CONFIG = {
-  password: "$anchit@10090807060504030201",
-  hostUsername: "SANCHIT12",
-  hostPhone: "7300092727",
+  password: "",
+  hostUsername: "",
+  hostPhone: "",
   hostId: "host-" + uuidv4(),
 };
 
